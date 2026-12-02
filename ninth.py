@@ -30,5 +30,4 @@ def test_bin_to_dec():
 
 if __name__ == "__main__":
     test_bin_to_dec()
-    print("Všechny testy prošly!")
     print(dec_to_bin(167))
